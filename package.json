@@ -34,7 +34,6 @@
     "types-write": "tsc index.js --checkJs --declaration --declarationMap --emitDeclarationOnly --types ./node.d.ts"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
     "eslint": "10.11.0",
     "eslint-config-gulp": "7.0.0",
     "prettier": "3.9.6",

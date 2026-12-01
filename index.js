@@ -1,3 +1,5 @@
+import process from "node:process";
+
 /** @type ((...args: any[]) => any )| undefined */
 var ogWrite = undefined;
 

@@ -1,7 +1,9 @@
-declare namespace NodeJS {
-  export interface Process {
+declare module "node:process" {
+  const process: {
     stdout: {
-      write: (...args: unknown[]) => void;
+      write: (...args: any[]) => any;
     };
-  }
+  };
+
+  export default process;
 }
