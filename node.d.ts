@@ -1,8 +1,7 @@
 declare namespace NodeJS {
   export interface Process {
     stdout: {
-      write: (...args: any[]) => any;
+      write: (...args: unknown[]) => void;
     };
   }
 }
-declare var process: NodeJS.Process;

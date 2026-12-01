@@ -15,7 +15,7 @@ export function mute() {
 }
 
 /**
- * Unmute the `process.stdout` stream by restoring the original `write` method.
+ * Unmutes a previously muted `process.stdout` stream by restoring the original `write` method.
  */
 export function unmute() {
   if (typeof ogWrite !== "undefined") {
